@@ -1,0 +1,254 @@
+{
+  "blender": "5.3.1",
+  "case": "no_ball",
+  "scene": {
+    "objects": 868,
+    "bodies": 123,
+    "active": 119,
+    "hinges": 2,
+    "materials": 33,
+    "frames": 240,
+    "fps": 30,
+    "substeps": 12,
+    "iterations": 28
+  },
+  "trigger_deg": 25,
+  "crossings": {
+    "stem": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ebb": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "flow": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "tripped": {
+    "stem": 0,
+    "ebb": 0,
+    "flow": 0
+  },
+  "hands": [
+    {
+      "onset": null,
+      "peak_frame": 1,
+      "peak_deg": 0.0,
+      "end_deg": 0.0
+    },
+    {
+      "onset": null,
+      "peak_frame": 2,
+      "peak_deg": 0.0,
+      "end_deg": 0.0
+    }
+  ],
+  "first_frame_max_tilt_deg": 0.0,
+  "min_center_height_m": 0.13747,
+  "max_pivot_drift_m": 0.0,
+  "ball_drop_m": 0.0,
+  "final_min_tilt_deg": 0.0,
+  "limits_deg": [
+    [
+      -114.0,
+      1.0
+    ],
+    [
+      -1.0,
+      114.0
+    ]
+  ],
+  "samples": [
+    [
+      1,
+      0,
+      0.0,
+      0.0
+    ],
+    [
+      24,
+      0,
+      0.0,
+      0.0
+    ],
+    [
+      47,
+      0,
+      0.0,
+      0.0
+    ],
+    [
+      53,
+      0,
+      0.0,
+      0.0
+    ],
+    [
+      99,
+      0,
+      0.0,
+      0.0
+    ],
+    [
+      125,
+      0,
+      0.0,
+      0.0
+    ],
+    [
+      168,
+      0,
+      0.0,
+      0.0
+    ],
+    [
+      177,
+      0,
+      0.0,
+      0.0
+    ],
+    [
+      181,
+      0,
+      0.0,
+      0.0
+    ],
+    [
+      189,
+      0,
+      0.0,
+      0.0
+    ],
+    [
+      194,
+      0,
+      0.0,
+      0.0
+    ],
+    [
+      220,
+      0,
+      0.0,
+      0.0
+    ],
+    [
+      240,
+      0,
+      0.0,
+      0.0
+    ]
+  ]
+}
